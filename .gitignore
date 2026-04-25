@@ -1,0 +1,26 @@
+# Large video files - Use Git LFS
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# Image files (optional)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep README
+!README.md
